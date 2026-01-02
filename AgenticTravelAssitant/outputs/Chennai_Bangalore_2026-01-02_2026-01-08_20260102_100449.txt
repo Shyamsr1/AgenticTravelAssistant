@@ -1,0 +1,139 @@
+**Trip Summary**
+===============
+
+* **Destination:** Bangalore
+* **Travel Dates:** January 2nd to January 8th, 2026
+* **Number of Travelers:** 2
+* **Preference:** Luxury
+* **Duration:** 7 days
+
+**Flight Selection**
+-------------------
+
+### Air India Flight FL0005
+
+* **From:** Chennai
+* **To:** Bangalore
+* **Departure Time:** January 2nd, 2026 at 03:08 AM
+* **Arrival Time:** January 8th, 2026 at 05:08 AM
+* **Price:** ₹3,695 per person
+
+**Hotel Selection**
+------------------
+
+### Green Leaf Resort
+
+* **Name:** Green Leaf Resort
+* **Stars:** 5.0
+* **Price per Night:** ₹5,018
+* **Amenities:** Breakfast and Gym
+
+**Day-wise Itinerary**
+---------------------
+
+### Day 1: January 2nd, 2026
+
+* Morning:
+	+ Visit Popular Fort (4.2/5)
+* Afternoon:
+	+ City tour (key landmarks + viewpoints)
+* Evening:
+	+ Evening at a lake / park + sunset
+
+### Day 2: January 3rd, 2026
+
+* Morning:
+	+ Guided heritage walk in the old city area
+* Afternoon:
+	+ Shopping at a local market / mall
+* Evening:
+	+ Street food + shopping street
+
+### Day 3: January 4th, 2026
+
+* Morning:
+	+ Temple visit + local breakfast
+* Afternoon:
+	+ Lunch + museum / art gallery
+* Evening:
+	+ Cultural show / live music (if available)
+
+### Day 4: January 5th, 2026
+
+* Morning:
+	+ Monument / museum visit (early hours)
+* Afternoon:
+	+ Guided food trail / cafe hopping
+* Evening:
+	+ Relax at hotel / spa / leisure
+
+### Day 5: January 6th, 2026
+
+* Morning:
+	+ Visit a popular park / botanical garden
+* Afternoon:
+	+ City tour (key landmarks + viewpoints)
+* Evening:
+	+ Evening at a lake / park + sunset
+
+### Day 6: January 7th, 2026
+
+* Morning:
+	+ Guided heritage walk in the old city area
+* Afternoon:
+	+ Shopping at a local market / mall
+* Evening:
+	+ Street food + shopping street
+
+### Day 7: January 8th, 2026
+
+* Morning:
+	+ Temple visit + local breakfast
+* Afternoon:
+	+ Lunch + museum / art gallery
+* Evening:
+	+ Cultural show / live music (if available)
+
+**Weather Forecast**
+-------------------
+
+| Date | Summary | Max Temp (°C) | Min Temp (°C) |
+| --- | --- | --- | --- |
+| January 2nd, 2026 | Rain | 26.4 | 18.9 |
+| January 3rd, 2026 | Partly Cloudy | 26.8 | 16.7 |
+| January 4th, 2026 | Partly Cloudy | 26.4 | 15.5 |
+| January 5th, 2026 | Partly Cloudy | 26.4 | 14.5 |
+| January 6th, 2026 | Partly Cloudy | 25.1 | 15.4 |
+| January 7th, 2026 | Partly Cloudy | 25.4 | 16.3 |
+| January 8th, 2026 | Partly Cloudy | 24.5 | 15.4 |
+
+**Budget Breakdown**
+-------------------
+
+* **Flight Total:** ₹7,390
+* **Hotel Total:** ₹35,126
+* **Local Total:** ₹49,000
+* **Total Estimated Cost:** ₹91,516
+
+**Why Selected This**
+---------------------
+
+### Flight
+
+Selected the top-ranked flight based on preference sorting (price/duration).
+
+### Hotel
+
+Selected the top-ranked hotel based on preference (stars/price) and filters.
+
+### Attractions
+
+Selected top-rated attractions and organized ~3 per day.
+
+### Weather
+
+Weather fetched from Open-Meteo for the travel dates (if geocoding succeeded).
+
+### Budget
+
+Estimated as flight + hotel + local daily expenses (heuristic by preference).

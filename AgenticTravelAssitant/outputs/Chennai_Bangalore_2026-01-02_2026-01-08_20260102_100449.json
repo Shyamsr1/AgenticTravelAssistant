@@ -1,0 +1,344 @@
+{
+  "trip_summary": {
+    "source": "Chennai",
+    "destination": "Bangalore",
+    "start_date": "2026-01-02",
+    "end_date": "2026-01-08",
+    "days": 7,
+    "travelers": 2,
+    "preference": "luxury",
+    "hotel_min_stars": 4,
+    "max_hotel_price_per_night": 13500.0,
+    "user_total_budget": null
+  },
+  "selected_flight": {
+    "flight_id": "FL0005",
+    "airline": "Air India",
+    "from": "Chennai",
+    "to": "Bangalore",
+    "departure_time": "2025-02-08T03:08:00",
+    "arrival_time": "2025-02-08T05:08:00",
+    "price": 3695,
+    "departure_datetime": "2026-01-02T03:08:00",
+    "arrival_datetime": "2026-01-08T05:08:00",
+    "departure_date": "2026-01-02",
+    "arrival_date": "2026-01-08",
+    "_departure_datetime": "2026-01-02T03:08:00",
+    "_arrival_datetime": "2026-01-08T05:08:00",
+    "_trip_start_date": "2026-01-02",
+    "_trip_end_date": "2026-01-08"
+  },
+  "selected_hotel": {
+    "hotel_id": "HOT0018",
+    "name": "Green Leaf Resort",
+    "city": "Bangalore",
+    "stars": 5.0,
+    "price_per_night": 5018,
+    "amenities": [
+      "breakfast",
+      "gym"
+    ]
+  },
+  "attractions": [
+    {
+      "place_id": "PLC0017",
+      "name": "Popular Fort",
+      "city": "Bangalore",
+      "type": "park",
+      "rating": 4.2
+    }
+  ],
+  "weather": {
+    "geocoding": {
+      "name": "Bengaluru",
+      "country": "India",
+      "latitude": 12.97194,
+      "longitude": 77.59369
+    },
+    "daily": [
+      {
+        "date": "2026-01-02",
+        "temp_max_c": 26.4,
+        "temp_min_c": 18.9,
+        "precipitation_mm": 0.3,
+        "wind_max_kph": 10.7,
+        "weather_code": 80,
+        "summary": "Rain"
+      },
+      {
+        "date": "2026-01-03",
+        "temp_max_c": 26.8,
+        "temp_min_c": 16.7,
+        "precipitation_mm": 0.0,
+        "wind_max_kph": 13.8,
+        "weather_code": 2,
+        "summary": "Partly cloudy"
+      },
+      {
+        "date": "2026-01-04",
+        "temp_max_c": 26.4,
+        "temp_min_c": 15.5,
+        "precipitation_mm": 0.0,
+        "wind_max_kph": 15.3,
+        "weather_code": 2,
+        "summary": "Partly cloudy"
+      },
+      {
+        "date": "2026-01-05",
+        "temp_max_c": 26.4,
+        "temp_min_c": 14.5,
+        "precipitation_mm": 0.0,
+        "wind_max_kph": 16.3,
+        "weather_code": 3,
+        "summary": "Partly cloudy"
+      },
+      {
+        "date": "2026-01-06",
+        "temp_max_c": 25.1,
+        "temp_min_c": 15.4,
+        "precipitation_mm": 0.0,
+        "wind_max_kph": 16.0,
+        "weather_code": 2,
+        "summary": "Partly cloudy"
+      },
+      {
+        "date": "2026-01-07",
+        "temp_max_c": 25.4,
+        "temp_min_c": 16.3,
+        "precipitation_mm": 0.0,
+        "wind_max_kph": 14.3,
+        "weather_code": 3,
+        "summary": "Partly cloudy"
+      },
+      {
+        "date": "2026-01-08",
+        "temp_max_c": 24.5,
+        "temp_min_c": 15.4,
+        "precipitation_mm": 0.0,
+        "wind_max_kph": 18.4,
+        "weather_code": 3,
+        "summary": "Partly cloudy"
+      }
+    ]
+  },
+  "itinerary": {
+    "Day 1": {
+      "morning": [
+        {
+          "place_id": "PLC0017",
+          "name": "Popular Fort",
+          "city": "Bangalore",
+          "type": "park",
+          "rating": 4.2
+        }
+      ],
+      "afternoon": [
+        {
+          "activity": "City tour (key landmarks + viewpoints)"
+        }
+      ],
+      "evening": [
+        {
+          "activity": "Evening at a lake / park + sunset"
+        }
+      ]
+    },
+    "Day 2": {
+      "morning": [
+        {
+          "activity": "Guided heritage walk in the old city area"
+        }
+      ],
+      "afternoon": [
+        {
+          "activity": "Shopping at a local market / mall"
+        }
+      ],
+      "evening": [
+        {
+          "activity": "Street food + shopping street"
+        }
+      ]
+    },
+    "Day 3": {
+      "morning": [
+        {
+          "activity": "Temple visit + local breakfast"
+        }
+      ],
+      "afternoon": [
+        {
+          "activity": "Lunch + museum / art gallery"
+        }
+      ],
+      "evening": [
+        {
+          "activity": "Cultural show / live music (if available)"
+        }
+      ]
+    },
+    "Day 4": {
+      "morning": [
+        {
+          "activity": "Monument / museum visit (early hours)"
+        }
+      ],
+      "afternoon": [
+        {
+          "activity": "Guided food trail / cafe hopping"
+        }
+      ],
+      "evening": [
+        {
+          "activity": "Relax at hotel / spa / leisure"
+        }
+      ]
+    },
+    "Day 5": {
+      "morning": [
+        {
+          "activity": "Visit a popular park / botanical garden"
+        }
+      ],
+      "afternoon": [
+        {
+          "activity": "City tour (key landmarks + viewpoints)"
+        }
+      ],
+      "evening": [
+        {
+          "activity": "Evening at a lake / park + sunset"
+        }
+      ]
+    },
+    "Day 6": {
+      "morning": [
+        {
+          "activity": "Guided heritage walk in the old city area"
+        }
+      ],
+      "afternoon": [
+        {
+          "activity": "Shopping at a local market / mall"
+        }
+      ],
+      "evening": [
+        {
+          "activity": "Street food + shopping street"
+        }
+      ]
+    },
+    "Day 7": {
+      "morning": [
+        {
+          "activity": "Temple visit + local breakfast"
+        }
+      ],
+      "afternoon": [
+        {
+          "activity": "Lunch + museum / art gallery"
+        }
+      ],
+      "evening": [
+        {
+          "activity": "Cultural show / live music (if available)"
+        }
+      ]
+    }
+  },
+  "budget": {
+    "flight_each": 3695.0,
+    "flight_total": 7390.0,
+    "hotel_per_night": 5018.0,
+    "hotel_total": 35126.0,
+    "local_per_person_per_day": 3500.0,
+    "local_total": 49000.0,
+    "total_estimated_cost": 91516.0,
+    "assumptions": {
+      "flight_price_interpretation": "treated as per traveler",
+      "hotel_rooms": "treated as 1 room",
+      "local_expense_basis": "heuristic by preference"
+    },
+    "user_total_budget": null,
+    "verdict": "Not evaluated"
+  },
+  "justifications": {
+    "flight": "Selected the top-ranked flight based on   preference sorting (price/duration).",
+    "hotel": "Selected the top-ranked hotel based on   preference (stars/price) and filters.",
+    "attractions": "Selected top-rated attractions and organized ~3 per day.",
+    "weather": "Weather fetched from Open-Meteo for the travel dates (if geocoding succeeded).",
+    "budget": "Estimated as flight + hotel + local daily expenses (heuristic by preference)."
+  },
+  "structured_highlights": {
+    "trip_summary": {
+      "source": "Chennai",
+      "destination": "Bangalore",
+      "start_date": "2026-01-02",
+      "end_date": "2026-01-08",
+      "days": 7,
+      "travelers": 2,
+      "preference": "luxury"
+    },
+    "selected_flight": {
+      "flight_id": "FL0005",
+      "airline": "Air India",
+      "from": "Chennai",
+      "to": "Bangalore",
+      "departure_time": "2025-02-08T03:08:00",
+      "arrival_time": "2025-02-08T05:08:00",
+      "price": 3695,
+      "departure_datetime": "2026-01-02T03:08:00",
+      "arrival_datetime": "2026-01-08T05:08:00",
+      "departure_date": "2026-01-02",
+      "arrival_date": "2026-01-08",
+      "_departure_datetime": "2026-01-02T03:08:00",
+      "_arrival_datetime": "2026-01-08T05:08:00",
+      "_trip_start_date": "2026-01-02",
+      "_trip_end_date": "2026-01-08"
+    },
+    "selected_hotel": {
+      "hotel_id": "HOT0018",
+      "name": "Green Leaf Resort",
+      "city": "Bangalore",
+      "stars": 5.0,
+      "price_per_night": 5018,
+      "amenities": [
+        "breakfast",
+        "gym"
+      ]
+    },
+    "attractions": [
+      {
+        "place_id": "PLC0017",
+        "name": "Popular Fort",
+        "city": "Bangalore",
+        "type": "park",
+        "rating": 4.2
+      }
+    ],
+    "budget_breakdown": {
+      "flight_each": 3695.0,
+      "flight_total": 7390.0,
+      "hotel_per_night": 5018.0,
+      "hotel_total": 35126.0,
+      "local_per_person_per_day": 3500.0,
+      "local_total": 49000.0,
+      "total_estimated_cost": 91516.0,
+      "assumptions": {
+        "flight_price_interpretation": "treated as per traveler",
+        "hotel_rooms": "treated as 1 room",
+        "local_expense_basis": "heuristic by preference"
+      },
+      "user_total_budget": null,
+      "verdict": "Not evaluated"
+    },
+    "why_selected_this": {
+      "flight": "Selected the top-ranked flight based on   preference sorting (price/duration).",
+      "hotel": "Selected the top-ranked hotel based on   preference (stars/price) and filters.",
+      "attractions": "Selected top-rated attractions and organized ~3 per day.",
+      "weather": "Weather fetched from Open-Meteo for the travel dates (if geocoding succeeded).",
+      "budget": "Estimated as flight + hotel + local daily expenses (heuristic by preference)."
+    }
+  },
+  "human_readable_markdown": "**Trip Summary**\n===============\n\n* **Destination:** Bangalore\n* **Travel Dates:** January 2nd to January 8th, 2026\n* **Number of Travelers:** 2\n* **Preference:** Luxury\n* **Duration:** 7 days\n\n**Flight Selection**\n-------------------\n\n### Air India Flight FL0005\n\n* **From:** Chennai\n* **To:** Bangalore\n* **Departure Time:** January 2nd, 2026 at 03:08 AM\n* **Arrival Time:** January 8th, 2026 at 05:08 AM\n* **Price:** ₹3,695 per person\n\n**Hotel Selection**\n------------------\n\n### Green Leaf Resort\n\n* **Name:** Green Leaf Resort\n* **Stars:** 5.0\n* **Price per Night:** ₹5,018\n* **Amenities:** Breakfast and Gym\n\n**Day-wise Itinerary**\n---------------------\n\n### Day 1: January 2nd, 2026\n\n* Morning:\n\t+ Visit Popular Fort (4.2/5)\n* Afternoon:\n\t+ City tour (key landmarks + viewpoints)\n* Evening:\n\t+ Evening at a lake / park + sunset\n\n### Day 2: January 3rd, 2026\n\n* Morning:\n\t+ Guided heritage walk in the old city area\n* Afternoon:\n\t+ Shopping at a local market / mall\n* Evening:\n\t+ Street food + shopping street\n\n### Day 3: January 4th, 2026\n\n* Morning:\n\t+ Temple visit + local breakfast\n* Afternoon:\n\t+ Lunch + museum / art gallery\n* Evening:\n\t+ Cultural show / live music (if available)\n\n### Day 4: January 5th, 2026\n\n* Morning:\n\t+ Monument / museum visit (early hours)\n* Afternoon:\n\t+ Guided food trail / cafe hopping\n* Evening:\n\t+ Relax at hotel / spa / leisure\n\n### Day 5: January 6th, 2026\n\n* Morning:\n\t+ Visit a popular park / botanical garden\n* Afternoon:\n\t+ City tour (key landmarks + viewpoints)\n* Evening:\n\t+ Evening at a lake / park + sunset\n\n### Day 6: January 7th, 2026\n\n* Morning:\n\t+ Guided heritage walk in the old city area\n* Afternoon:\n\t+ Shopping at a local market / mall\n* Evening:\n\t+ Street food + shopping street\n\n### Day 7: January 8th, 2026\n\n* Morning:\n\t+ Temple visit + local breakfast\n* Afternoon:\n\t+ Lunch + museum / art gallery\n* Evening:\n\t+ Cultural show / live music (if available)\n\n**Weather Forecast**\n-------------------\n\n| Date | Summary | Max Temp (°C) | Min Temp (°C) |\n| --- | --- | --- | --- |\n| January 2nd, 2026 | Rain | 26.4 | 18.9 |\n| January 3rd, 2026 | Partly Cloudy | 26.8 | 16.7 |\n| January 4th, 2026 | Partly Cloudy | 26.4 | 15.5 |\n| January 5th, 2026 | Partly Cloudy | 26.4 | 14.5 |\n| January 6th, 2026 | Partly Cloudy | 25.1 | 15.4 |\n| January 7th, 2026 | Partly Cloudy | 25.4 | 16.3 |\n| January 8th, 2026 | Partly Cloudy | 24.5 | 15.4 |\n\n**Budget Breakdown**\n-------------------\n\n* **Flight Total:** ₹7,390\n* **Hotel Total:** ₹35,126\n* **Local Total:** ₹49,000\n* **Total Estimated Cost:** ₹91,516\n\n**Why Selected This**\n---------------------\n\n### Flight\n\nSelected the top-ranked flight based on preference sorting (price/duration).\n\n### Hotel\n\nSelected the top-ranked hotel based on preference (stars/price) and filters.\n\n### Attractions\n\nSelected top-rated attractions and organized ~3 per day.\n\n### Weather\n\nWeather fetched from Open-Meteo for the travel dates (if geocoding succeeded).\n\n### Budget\n\nEstimated as flight + hotel + local daily expenses (heuristic by preference)."
+}
